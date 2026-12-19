@@ -1,0 +1,66 @@
+{
+  "0.5": {
+    "fixed": {
+      "pooled_raw_rmse_deg": 16.098757248623176,
+      "pooled_kalman_rmse_deg": 16.098757248623176,
+      "per_trial_raw_sd_deg": 0.8061095919866286,
+      "per_trial_kalman_sd_deg": 0.8061095919866286,
+      "raw_ci95_deg": [
+        15.985847709933836,
+        16.19787025668777
+      ],
+      "kalman_ci95_deg": [
+        15.981368219473689,
+        16.205481753236803
+      ],
+      "locked_fraction": 0.2119444999999998
+    },
+    "closed": {
+      "pooled_raw_rmse_deg": 13.95592077292794,
+      "pooled_kalman_rmse_deg": 14.657119153391413,
+      "per_trial_raw_sd_deg": 1.0999035792675658,
+      "per_trial_kalman_sd_deg": 1.2679669400117979,
+      "raw_ci95_deg": [
+        13.819706615934026,
+        14.106093064098022
+      ],
+      "kalman_ci95_deg": [
+        14.462333017797144,
+        14.841411810367719
+      ],
+      "locked_fraction": 0.2936332500000004
+    }
+  },
+  "0.2": {
+    "fixed": {
+      "pooled_raw_rmse_deg": 12.579907536486521,
+      "pooled_kalman_rmse_deg": 12.579907536486521,
+      "per_trial_raw_sd_deg": 1.635941361023145,
+      "per_trial_kalman_sd_deg": 1.635941361023145,
+      "raw_ci95_deg": [
+        12.368225623289879,
+        12.794024877573001
+      ],
+      "kalman_ci95_deg": [
+        12.366311791694619,
+        12.803238507191116
+      ],
+      "locked_fraction": 0.2979544999999998
+    },
+    "closed": {
+      "pooled_raw_rmse_deg": 9.53445086341416,
+      "pooled_kalman_rmse_deg": 8.356254994105845,
+      "per_trial_raw_sd_deg": 0.6358996797449619,
+      "per_trial_kalman_sd_deg": 0.8912634594433263,
+      "raw_ci95_deg": [
+        9.451874605663521,
+        9.618796384937527
+      ],
+      "kalman_ci95_deg": [
+        8.236545402178,
+        8.486953116003917
+      ],
+      "locked_fraction": 0.7950777500000007
+    }
+  }
+}
