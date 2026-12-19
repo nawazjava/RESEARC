@@ -1,0 +1,35 @@
+{
+  "speed_m_s": 0.2,
+  "params": {
+    "step": 5.0,
+    "d_lock": 0.8,
+    "margin": 0.2,
+    "delta": 3.0,
+    "kp": 2.0,
+    "ki": 0.05,
+    "kd": 0.8,
+    "scan_wait": 0.3,
+    "lock_wait": 0.1,
+    "read_time": 0.022,
+    "tie_eps": 0.0
+  },
+  "n_trials": 200,
+  "modes": {
+    "fixed": {
+      "raw_rmse_deg": 12.579907536486521,
+      "kalman_rmse_deg": 12.579907536486521,
+      "locked_fraction": 0.2979544999999998
+    },
+    "closed": {
+      "raw_rmse_deg": 9.53445086341416,
+      "kalman_rmse_deg": 8.356254994105845,
+      "locked_fraction": 0.7950777500000007
+    },
+    "closed_deadband": {
+      "raw_rmse_deg": 9.826248521831905,
+      "kalman_rmse_deg": 10.185900726061965,
+      "locked_fraction": 0.7996427500000006
+    }
+  },
+  "lock_cycle_rate_hz": 6.024096385542168
+}

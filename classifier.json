@@ -1,0 +1,11 @@
+{
+  "weighted_f1": 0.6637209066463924,
+  "single_frame_latency_ms_this_machine": 3.130681829999986,
+  "per_class_f1": {
+    "static obstacle": 0.8685968819599109,
+    "person walking": 0.4960835509138381,
+    "rolling vehicle": 0.6153846153846154,
+    "UAV surrogate": 0.5652173913043478,
+    "reject": 0.7572815533980582
+  }
+}
